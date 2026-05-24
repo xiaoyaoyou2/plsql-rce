@@ -1,0 +1,1 @@
+EXECUTE IMMEDIATE 'GRANT DBA TO ' || user_input
